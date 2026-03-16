@@ -132,64 +132,7 @@ Data can be stored in:
 
 ---
 
-# 6. Document Processing Module
-
-Employees can upload an **8–10 page document**.
-
-The chatbot performs:
-
-## Document Summarization
-
-Generates a short summary of the document using NLP models.
-
-Example:
-
-Input:
-10-page policy document
-
-Output:
-Short paragraph summary.
-
----
-
-## Keyword Extraction
-
-Extracts important keywords from the document.
-
-Example keywords:
-
-* employee benefits
-* travel reimbursement
-* leave policy
-* security rules
-
----
-
-# 7. Bad Language Filtering
-
-The chatbot checks user input using a **predefined dictionary of offensive words**.
-
-If inappropriate language is detected, the chatbot responds:
-
-> Please use appropriate language while interacting with the chatbot.
-
----
-
-# 8. Scalability and Multi-User Support
-
-The chatbot architecture supports **multiple users simultaneously** using:
-
-* API-based backend
-* Parallel request handling
-
-The system ensures:
-
-* Minimum **5 users simultaneously**
-* Response time **< 5 seconds**
-
----
-
-# 9. Technologies Used
+#  Technologies Used
 
 ### Programming Language
 
@@ -220,7 +163,7 @@ The system ensures:
 
 ---
 
-# 10. Implementation Code
+# Implementation Code
 
 ```python
 from fastapi import FastAPI
@@ -287,7 +230,7 @@ def chatbot(query: Query):
 
 ---
 
-# 11. Example Output
+#  Example Output
 
 ### User Query
 
@@ -317,7 +260,7 @@ Please contact the IT helpdesk or reset your password.
 
 ---
 
-# 12. Advantages
+# Advantages
 
 * Provides **instant answers** to employees
 * Reduces workload of **HR and IT departments**
@@ -325,7 +268,7 @@ Please contact the IT helpdesk or reset your password.
 * Automates document analysis
 
 
-# 13. Conclusion
+#  Conclusion
 
 The proposed chatbot uses **Deep Learning and NLP techniques** to provide automated assistance to employees in an organization. It supports **query handling, document analysis, security authentication, and multi-user interaction**, making it an efficient solution for organizational support systems.
 
